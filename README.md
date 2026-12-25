@@ -1,12 +1,12 @@
 # ANALYTIX | Data Analytics Portfolio
 
-**Turning raw data into meaningful insights through business intelligence, analytics and predictive modelling.**
-
-This repository brings together four projects from my data analytics internship at Thiranex EduTech LLP, covering sales performance, customer behaviour, historical revenue forecasting and data cleaning. ANALYTIX brings their datasets, visualisations and results into one interactive web workspace.
+ANALYTIX brings together four projects from my data analytics internship at Thiranex EduTech LLP. Explore sales trends, compare customer groups, test revenue forecasts and review data quality in one dashboard.
 
 [**Explore the live dashboard**](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/) · [Dashboard source code](./ANALYTIX/) · [Projects](#analytics-projects) · [Getting started](#getting-started)
 
 ---
+
+[![ANALYTIX overview with sales totals, monthly revenue and product mix](https://github.com/user-attachments/assets/cb6eca7d-8ee7-433d-91a8-d1861262f0b4)](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/#/overview)
 
 ## About ANALYTIX
 
@@ -37,11 +37,17 @@ These figures come from the bundled project snapshot, not a live production data
 
 ## Analytics workflow
 
-1. **Collect and inspect** source datasets and workbook records.
-2. **Prepare and validate** data by handling missing values, duplicates and quality issues.
-3. **Analyse and model** sales trends, customer groups and time-series revenue.
-4. **Evaluate** model performance and verify the resulting metrics.
-5. **Visualise and communicate** insights through charts, reports and the web dashboard.
+```mermaid
+flowchart LR
+    A[Sales workbook] --> B[Revenue trends]
+    C[Synthetic datasets] --> D[Cleaning and quality audit]
+    C --> E[Customer segments]
+    C --> F[Forecast comparison]
+    B --> G[ANALYTIX dashboard]
+    D --> G
+    E --> G
+    F --> G
+```
 
 ## Results from the Python demos
 
@@ -51,19 +57,25 @@ These scripts use **synthetic data**. The figures below describe the demonstrati
 
 SARIMA had a mean absolute error of **747.59** on the six-month holdout, compared with **2,217.50** for Random Forest. The January–June 2025 forecast is a historical exercise.
 
-![Historical revenue and model forecasts](./Predictive%20Analytics%20Using%20Historical%20Data/forecast.png)
+[![Forecast report comparing SARIMA and Random Forest on synthetic revenue](https://github.com/user-attachments/assets/3afde0cd-d635-47e5-8ff3-6d4affc51d82)](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/#/forecasting)
+
+[View the original forecast chart](./Predictive%20Analytics%20Using%20Historical%20Data/forecast.png)
 
 ### Customer segmentation
 
 Of the two to six clusters tested, **two clusters** had the highest silhouette score (0.515). The [segment summary](./Customer%20Segmentation%20Project/segment_summary.csv) compares their purchasing patterns.
 
-![Customer segments on the demonstration dataset](./Customer%20Segmentation%20Project/segments.png)
+The dashboard groups 360 profiles into 240 occasional and 120 high-value customers. Select either group to compare spending and purchase frequency.
+
+[![Spending by income and a breakdown of the two customer groups](https://github.com/user-attachments/assets/5f5e5d59-c8c1-450a-8772-dc235b03ac77)](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/#/customers)
+
+[View the original segment chart](./Customer%20Segmentation%20Project/segments.png)
 
 ### Data quality
 
 Removing **22 duplicate rows** left 520 of 542 records. The pipeline flagged 25 negative amounts for review and kept them in the output.
 
-![Data quality audit of the cleaning steps](./Data%20Cleaning%20%26%20Reporting%20Automation/quality.png)
+[View the data quality audit chart](./Data%20Cleaning%20%26%20Reporting%20Automation/quality.png)
 
 ## Technology stack
 
