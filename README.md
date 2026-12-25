@@ -2,6 +2,12 @@
 
 Four projects from my data analytics internship at Thiranex EduTech LLP explore sales performance, customer behavior, data quality and revenue forecasting. Open the Power BI and Excel files to explore the dashboards, or start with the Python charts and results below.
 
+## ANALYTIX — Interactive web dashboard
+
+[Open the live dashboard](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/) · [Website source code and setup instructions](./ANALYTIX/)
+
+Run locally with Node.js 22: `cd ANALYTIX`, `npm ci`, then `npm run dev`.
+
 ## Explore the projects
 
 | Business question | Method | Files |

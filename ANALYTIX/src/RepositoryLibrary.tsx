@@ -1,0 +1,31 @@
+import {useMemo,useState} from 'react'
+import {BookOpen,ChartNoAxesCombined,Code2,Database,Download,FileSpreadsheet,FileText,FolderOpen,Github,Search,X} from 'lucide-react'
+import {D,datasets,num} from './data'
+import {link} from './pages'
+import {Modal,Select} from './charts'
+import {repository,repositoryProjects,tableCount,fileLink,fileSize,downloadOriginal,sourceText,chartImage,type RepositoryFile,type FileKind} from './repository'
+const kindIcon={Dataset:Database,Workbook:FileSpreadsheet,'Power BI':ChartNoAxesCombined,Chart:ChartNoAxesCombined,Documentation:BookOpen,Script:Code2,Requirements:FileText}
+const projectNotes:Record<string,string>={Sales:'Excel workbook, all three sheets and the original Power BI report.',Customers:'Raw customer attributes, cluster assignments, profiles and model-selection results.',Forecasting:'Original and processed history, forecasts, holdout predictions and model metrics.','Data quality':'Raw and cleaned order records, quality audit and original chart.',Repository:'Project-level documentation for all four analytics projects.'}
+const tableNames:Partial<Record<keyof typeof D,string>>={sales:'Raw Data sheet',salesDashboard:'Dashboard sheet',salesSummary:'Summary sheet',silhouette:'Silhouette scores'}
+export function RepositoryLibrary(){
+ const [project,setProject]=useState('All projects'),[kind,setKind]=useState('All file types'),[query,setQuery]=useState(''),[preview,setPreview]=useState<RepositoryFile|null>(null)
+ const files=useMemo(()=>repository.files.filter(f=>(project==='All projects'||f.project===project)&&(kind==='All file types'||f.kind===kind)&&`${f.name} ${f.description} ${f.path}`.toLowerCase().includes(query.trim().toLowerCase())),[project,kind,query])
+ const groups=repositoryProjects.map(p=>({project:p,files:files.filter(f=>f.project===p)})).filter(g=>g.files.length)
+ const totalRows=Object.values(D).reduce((n,rows)=>n+rows.length,0)
+ function card(f:RepositoryFile){const Icon=kindIcon[f.kind];return <article className="repo-file" key={f.path}>
+  <div className="file-main"><span className={'file-icon file-'+f.kind.toLowerCase().replace(' ','-')}><Icon size={20}/></span><div><h3>{f.name}</h3><div className="file-meta">{f.kind} · {fileSize(f.size)}{f.datasets.length>0&&` · ${f.datasets.reduce((n,k)=>n+D[k].length,0)} rows`}</div><p>{f.description}</p></div></div>
+  <div className="file-actions">{f.datasets.map(k=><a key={k} href={link(5,k)} className="secondary repo-table-link"><Database size={15}/>{tableNames[k]||'Browse data'}</a>)}
+   {['Chart','Documentation','Script','Requirements'].includes(f.kind)&&f.base64&&<button className="secondary" onClick={()=>setPreview(f)}>Preview</button>}
+   {f.base64&&<button className="secondary" aria-label={'Download '+f.name} onClick={()=>downloadOriginal(f)}><Download size={15}/>Download</button>}
+   <a className="textlink repo-source-link" href={fileLink(f)} target="_blank" rel="noreferrer" aria-label={'Open '+f.name+' on GitHub'}><Github size={15}/>{f.kind==='Power BI'?'Open original':'GitHub'}</a>
+  </div></article>}
+ return <><div className="heading repo-heading"><div><h1>Repository Library</h1><p>Explore the imported data, original files and analytical results from all four projects.</p></div><div className="actions"><a className="secondary" target="_blank" rel="noreferrer" href={`${repository.repo}/tree/${repository.commit}`}><Github size={17}/>Source commit</a></div></div>
+ <div className="repo-stats panel"><div><Database size={22}/><strong>{tableCount}</strong><span>Browsable tables</span></div><div><FolderOpen size={22}/><strong>{repository.files.length}</strong><span>Repository files</span></div><div><ChartNoAxesCombined size={22}/><strong>{num(totalRows)}</strong><span>Input & output rows</span></div><div><BookOpen size={22}/><strong>4</strong><span>Analytics projects</span></div></div>
+ <div className="snapshot-note"><div><strong>Snapshot from GitHub</strong><span>{repository.branch} · commit <code>{repository.commit.slice(0,8)}</code> · exact original files available for download except the two Power BI reports.</span></div><a className="textlink" href={`${repository.repo}/tree/${repository.commit}`} target="_blank" rel="noreferrer">View repository</a></div>
+ <section className="panel repo-content"><div className="paneltop"><h2>Files and datasets</h2><span className="sub">{files.length} of {repository.files.length} files</span></div><div className="repo-filters filters"><label className="field"><Search size={17}/><input aria-label="Search repository files" placeholder="Search files and data" value={query} onChange={e=>setQuery(e.target.value)}/>{query&&<button className="icon" aria-label="Clear search" onClick={()=>setQuery('')}><X size={16}/></button>}</label><Select label="Project" value={project} set={setProject} options={['All projects',...repositoryProjects].map(p=>[p,p])}/><Select label="File type" value={kind} set={setKind} options={['All file types',...Object.keys(kindIcon)].map(p=>[p,p])}/></div>
+ {!files.length&&<p className="empty">No matching files. Try a different search or filter.</p>}
+ {groups.map(g=><section key={g.project} className="repo-group"><div className="repo-group-heading"><h2>{g.project} <span>{g.files.length}</span></h2><p>{projectNotes[g.project]}</p></div>{g.files.map(card)}</section>)}</section>
+ <p className="note repo-note">The 11 CSV files are imported directly. The three workbook sheets use formula values recalculated from the sales records; silhouette scores come from the customer results document. Input and output tables overlap, so total table rows are not unique records. The two original PBIX models are linked, not extracted or verified in the browser.</p>
+ {preview&&<Modal wide title={preview.name} close={()=>setPreview(null)}>{preview.kind==='Chart'?<img className="repo-chart" alt={preview.description} src={chartImage(preview)}/>:<pre className="repo-preview-text">{sourceText(preview)}</pre>}<div className="repo-preview-actions"><button className="primary" onClick={()=>downloadOriginal(preview)}><Download size={17}/>Download original</button><a href={fileLink(preview)} className="secondary" target="_blank" rel="noreferrer"><Github size={17}/>Open on GitHub</a></div></Modal>}
+ </>
+}
