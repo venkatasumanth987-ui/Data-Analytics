@@ -1,0 +1,2 @@
+# Sales dashboard
+Original 420 transactions. Open Sales_Dashboard.xlsx in Excel, enable calculation, select region in B2. All four charts and KPIs reference the same region flag. Independently checked all-region totals: revenue 174720.08, units 2992, orders 420. Original PBIX unchanged. Excel rendering and interactive testing not performed.
