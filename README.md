@@ -4,8 +4,6 @@ ANALYTIX brings four projects from my Thiranex EduTech LLP internship into one d
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-26354F?style=for-the-badge&logo=vercel&logoColor=white)](https://analytix-gules.vercel.app/)
 [![Source Code](https://img.shields.io/badge/Source_Code-57418B?style=for-the-badge&logo=github&logoColor=white)](./ANALYTIX/)
-[![Projects](https://img.shields.io/badge/Projects-1565A7?style=for-the-badge&logo=python&logoColor=white)](#how-it-works)
-[![Getting Started](https://img.shields.io/badge/Getting_Started-CC0000?style=for-the-badge&logo=readthedocs&logoColor=white)](#run-locally)
 
 [![ANALYTIX overview with sales totals, monthly revenue and product mix](https://github.com/user-attachments/assets/cb6eca7d-8ee7-433d-91a8-d1861262f0b4)](https://analytix-gules.vercel.app/#/overview)
 
