@@ -1,21 +1,47 @@
-# Data Analytics Portfolio
+# ANALYTIX | Data Analytics Portfolio
 
-Four projects from my data analytics internship at Thiranex EduTech LLP explore sales performance, customer behavior, data quality and revenue forecasting. Open the Power BI and Excel files to explore the dashboards, or start with the Python charts and results below.
+**Turning raw data into meaningful insights through business intelligence, analytics and predictive modelling.**
 
-## ANALYTIX — Interactive web dashboard
+This repository brings together four projects from my data analytics internship at Thiranex EduTech LLP, covering sales performance, customer behaviour, historical revenue forecasting and data cleaning. ANALYTIX brings their datasets, visualisations and results into one interactive web workspace.
 
-[Open the live dashboard](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/) · [Website source code and setup instructions](./ANALYTIX/)
+[**Explore the live dashboard**](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/) · [Dashboard source code](./ANALYTIX/) · [Projects](#analytics-projects) · [Getting started](#getting-started)
 
-Run locally with Node.js 22: `cd ANALYTIX`, `npm ci`, then `npm run dev`.
+---
 
-## Explore the projects
+## About ANALYTIX
 
-| Business question | Method | Files |
-| --- | --- | --- |
-| [How do sales and revenue change over time?](./Sales%20%26%20Revenue%20Analysis%20Dashboard/) | Interactive reporting in Power BI and Excel | [Power BI](./Sales%20%26%20Revenue%20Analysis%20Dashboard/Original_Sales.pbix) · [Excel](./Sales%20%26%20Revenue%20Analysis%20Dashboard/Sales_Dashboard.xlsx) |
-| [Which customers behave alike?](./Customer%20Segmentation%20Project/) | Compare clusters using age, income, recency, frequency and monetary value | [Results](./Customer%20Segmentation%20Project/RESULTS.md) · [Power BI](./Customer%20Segmentation%20Project/Original_Customer.pbix) |
-| [Which records need review?](./Data%20Cleaning%20%26%20Reporting%20Automation/) | Remove duplicates, handle missing values and flag unusual records | [Audit](./Data%20Cleaning%20%26%20Reporting%20Automation/audit.csv) · [Results](./Data%20Cleaning%20%26%20Reporting%20Automation/RESULTS.md) |
-| [Which model forecasts revenue more accurately?](./Predictive%20Analytics%20Using%20Historical%20Data/) | Compare SARIMA and Random Forest on six held-out months | [Metrics](./Predictive%20Analytics%20Using%20Historical%20Data/metrics.csv) · [Forecast](./Predictive%20Analytics%20Using%20Historical%20Data/forecast.csv) |
+ANALYTIX is a responsive analytics dashboard built with React and TypeScript. It combines the original project outputs with an interactive interface for exploring data and understanding analytical results.
+
+- **Interactive reports:** Revenue trends, regional performance, customer segments, forecast comparisons and quality audits.
+- **Data Explorer:** Search, sort, inspect and export records across 15 tables.
+- **Repository Library:** Browse the 31 files from the original analytics projects, download available datasets and preview charts and documentation.
+- **Cross-device experience:** Responsive layouts for desktop and mobile, collapsible navigation and configurable display preferences.
+
+### Project highlights
+
+| Sales analysis | Customer segmentation | Revenue forecasting | Data quality |
+| :--- | :--- | :--- | :--- |
+| $174,720.08 revenue | 360 customer records | 48 months of history | 542 raw records |
+| 420 transactions | 2 customer clusters | 6-month holdout | 520 cleaned records |
+
+These figures come from the bundled project snapshot, not a live production database. The workbook and Python demonstration datasets are separate sources.
+
+## Analytics projects
+
+| Project | Objective | Methods and tools | Explore |
+| --- | --- | --- | --- |
+| **Sales & Revenue Analysis** | Understand revenue trends, regional contribution and product performance | Power BI, Excel, KPI analysis | [Project folder](./Sales%20%26%20Revenue%20Analysis%20Dashboard/) · [Power BI](./Sales%20%26%20Revenue%20Analysis%20Dashboard/Original_Sales.pbix) · [Excel](./Sales%20%26%20Revenue%20Analysis%20Dashboard/Sales_Dashboard.xlsx) |
+| **Customer Segmentation** | Identify groups with similar purchasing behaviour | Python, K-Means clustering, feature analysis | [Project folder](./Customer%20Segmentation%20Project/) · [Results](./Customer%20Segmentation%20Project/RESULTS.md) · [Power BI](./Customer%20Segmentation%20Project/Original_Customer.pbix) |
+| **Predictive Analytics** | Compare models for forecasting future revenue | SARIMA, Random Forest, time-series evaluation | [Project folder](./Predictive%20Analytics%20Using%20Historical%20Data/) · [Metrics](./Predictive%20Analytics%20Using%20Historical%20Data/metrics.csv) · [Forecast](./Predictive%20Analytics%20Using%20Historical%20Data/forecast.csv) |
+| **Data Cleaning & Reporting Automation** | Improve data quality and identify records requiring review | Pandas, validation, deduplication, reporting | [Project folder](./Data%20Cleaning%20%26%20Reporting%20Automation/) · [Audit](./Data%20Cleaning%20%26%20Reporting%20Automation/audit.csv) · [Results](./Data%20Cleaning%20%26%20Reporting%20Automation/RESULTS.md) |
+
+## Analytics workflow
+
+1. **Collect and inspect** source datasets and workbook records.
+2. **Prepare and validate** data by handling missing values, duplicates and quality issues.
+3. **Analyse and model** sales trends, customer groups and time-series revenue.
+4. **Evaluate** model performance and verify the resulting metrics.
+5. **Visualise and communicate** insights through charts, reports and the web dashboard.
 
 ## Results from the Python demos
 
@@ -39,13 +65,75 @@ Removing **22 duplicate rows** left 520 of 542 records. The pipeline flagged 25 
 
 ![Data quality audit of the cleaning steps](./Data%20Cleaning%20%26%20Reporting%20Automation/quality.png)
 
-## Run a demo
+## Technology stack
 
-Download the repository and open a terminal in any of the three Python project folders. Use a virtual environment and run these commands in a working copy because the scripts regenerate output files.
+| Area | Technologies |
+| --- | --- |
+| Data analysis and preparation | Python, Pandas, NumPy, Microsoft Excel |
+| Machine learning and forecasting | Scikit-learn, K-Means, Random Forest, Statsmodels, SARIMA |
+| Visualisation and business intelligence | Power BI, Matplotlib |
+| Web application | React, TypeScript, Vite, CSS, Lucide icons |
+| Source control | Git and GitHub |
 
-```sh
+## Repository structure
+
+```text
+Data-Analytics/
+├── ANALYTIX/
+│   ├── src/                 # Dashboard UI, charts, data, and assets
+│   ├── scripts/             # Data import and portable build helpers
+│   ├── tests/               # Analytics consistency tests
+│   ├── package.json         # Frontend dependencies and commands
+│   └── README.md            # Dashboard setup and documentation
+├── Sales & Revenue Analysis Dashboard/
+├── Customer Segmentation Project/
+├── Predictive Analytics Using Historical Data/
+├── Data Cleaning & Reporting Automation/
+└── README.md
+```
+
+## Getting started
+
+### 1. Run ANALYTIX locally
+
+Install Node.js 22 or newer, then clone the repository:
+
+```bash
+git clone https://github.com/venkatasumanth987-ui/Data-Analytics.git
+cd Data-Analytics/ANALYTIX
+npm ci
+npm run dev
+```
+
+Open the local URL shown in the terminal. The application uses bundled data and does not require an API key or backend server.
+
+To verify calculations and create a production build:
+
+```bash
+npm test
+npm run build
+npm run preview
+```
+
+### 2. Run a Python analytics demo
+
+Open a terminal in any of the three Python project folders. Use a virtual environment and run the commands in a working copy, since the scripts regenerate output files.
+
+```bash
 python -m pip install -r requirements.txt
 python run.py
 ```
 
-Compare the generated CSV files and chart with the folder’s `RESULTS.md`. For the sales dashboard, download the workbook or report and open it in Excel or Power BI Desktop.
+Compare the generated CSV files and chart with the folder's `RESULTS.md`.
+
+### 3. Open original reporting files
+
+Download the Excel workbook or PBIX report from the appropriate project folder and open it using Microsoft Excel or Power BI Desktop. The original Power BI reports are linked from ANALYTIX, not rendered inside the web dashboard.
+
+## Data and reproducibility
+
+The web application uses a saved repository snapshot with 15 browsable tables, including 11 CSV datasets, three Excel sheets and model-selection scores. It supports offline analysis of that snapshot; changes to the source repository are not automatically synced. Each project's README and results document explain the original workflow and limitations.
+
+---
+
+**Built as a practical data analytics and business intelligence portfolio.**
