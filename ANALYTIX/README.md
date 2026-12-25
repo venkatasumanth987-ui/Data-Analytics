@@ -4,7 +4,7 @@ A dark, interactive workspace by Boddapati Venkata Sumanth for the [four analyti
 
 The overview links to sales, customer segmentation, forecasting and data quality. Use the Data explorer to search all 15 tables and export the filtered rows. Repository Library groups all 31 repository files by project, with original file downloads, previews, and direct links into the data explorer. Methodology explains the models, metrics and data sources. Ctrl+K or Cmd+K opens workspace search.
 
-**[Open the live ANALYTIX dashboard](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/)**
+**[Open the live ANALYTIX dashboard](https://analytix-gules.vercel.app/)**
 
 ## Data
 

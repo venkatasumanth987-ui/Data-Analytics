@@ -2,24 +2,24 @@
 
 ANALYTIX brings together four projects from my data analytics internship at Thiranex EduTech LLP. Explore sales trends, compare customer groups, test revenue forecasts and review data quality in one dashboard.
 
-[**Explore the live dashboard**](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/) · [Dashboard source code](./ANALYTIX/) · [Projects](#analytics-projects) · [Getting started](#getting-started)
+[**Explore the live dashboard**](https://analytix-gules.vercel.app/) · [Dashboard source code](./ANALYTIX/) · [Projects](#analytics-projects) · [Getting started](#getting-started)
 
 ---
 
-[![ANALYTIX overview with sales totals, monthly revenue and product mix](https://github.com/user-attachments/assets/cb6eca7d-8ee7-433d-91a8-d1861262f0b4)](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/#/overview)
+[![ANALYTIX overview with sales totals, monthly revenue and product mix](https://github.com/user-attachments/assets/cb6eca7d-8ee7-433d-91a8-d1861262f0b4)](https://analytix-gules.vercel.app/#/overview)
 
-## About ANALYTIX
+## What you can explore
 
-ANALYTIX is a responsive analytics dashboard built with React and TypeScript. It combines the original project outputs with an interactive interface for exploring data and understanding analytical results.
+Start with the [overview](https://analytix-gules.vercel.app/#/overview) for a summary, then open the [Data Explorer](https://analytix-gules.vercel.app/#/explorer) to inspect the records behind each report.
 
 - **Interactive reports:** Revenue trends, regional performance, customer segments, forecast comparisons and quality audits.
 - **Data Explorer:** Search, sort, inspect and export records across 15 tables.
 - **Repository Library:** Browse the 31 files from the original analytics projects, download available datasets and preview charts and documentation.
 - **Cross-device experience:** Responsive layouts for desktop and mobile, collapsible navigation and configurable display preferences.
 
-### Project highlights
+### Explore the reports
 
-| Sales analysis | Customer segmentation | Revenue forecasting | Data quality |
+| [Sales analysis](https://analytix-gules.vercel.app/#/sales) | [Customer segmentation](https://analytix-gules.vercel.app/#/customers) | [Revenue forecasting](https://analytix-gules.vercel.app/#/forecasting) | [Data quality](https://analytix-gules.vercel.app/#/quality) |
 | :--- | :--- | :--- | :--- |
 | $174,720.08 revenue | 360 customer records | 48 months of history | 542 raw records |
 | 420 transactions | 2 customer clusters | 6-month holdout | 520 cleaned records |
@@ -57,7 +57,7 @@ These scripts use **synthetic data**. The figures below describe the demonstrati
 
 SARIMA had a mean absolute error of **747.59** on the six-month holdout, compared with **2,217.50** for Random Forest. The January–June 2025 forecast is a historical exercise.
 
-[![Forecast report comparing SARIMA and Random Forest on synthetic revenue](https://github.com/user-attachments/assets/3afde0cd-d635-47e5-8ff3-6d4affc51d82)](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/#/forecasting)
+[![Forecast report comparing SARIMA and Random Forest on synthetic revenue](https://github.com/user-attachments/assets/3afde0cd-d635-47e5-8ff3-6d4affc51d82)](https://analytix-gules.vercel.app/#/forecasting)
 
 [View the original forecast chart](./Predictive%20Analytics%20Using%20Historical%20Data/forecast.png)
 
@@ -67,7 +67,7 @@ Of the two to six clusters tested, **two clusters** had the highest silhouette s
 
 The dashboard groups 360 profiles into 240 occasional and 120 high-value customers. Select either group to compare spending and purchase frequency.
 
-[![Spending by income and a breakdown of the two customer groups](https://github.com/user-attachments/assets/5f5e5d59-c8c1-450a-8772-dc235b03ac77)](https://analytix-dashboard.b-venkata-su-8076.chatgpt.site/#/customers)
+[![Spending by income and a breakdown of the two customer groups](https://github.com/user-attachments/assets/5f5e5d59-c8c1-450a-8772-dc235b03ac77)](https://analytix-gules.vercel.app/#/customers)
 
 [View the original segment chart](./Customer%20Segmentation%20Project/segments.png)
 
