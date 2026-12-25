@@ -1,0 +1,543 @@
+OrderID,Category,Region,Amount,Quantity,Email
+1,Electronics,West,,8.0,user0@example.com
+2,Beauty,East,,1.0,user1@example.com
+3,Beauty,East,,3.0,user2@example.com
+4,SPORTS,South,,7.0,user3@example.com
+5,SPORTS,West,,2.0,user4@example.com
+6,Home,West,,6.0,user5@example.com
+7,Electronics,South,,7.0,user6@example.com
+8,Beauty,East,,6.0,user7@example.com
+9, apparel ,South,,3.0,user8@example.com
+10,Electronics,South,,1.0,user9@example.com
+11,SPORTS,North,,8.0,user10@example.com
+12,Home,East,,3.0,user11@example.com
+13,Beauty,East,,8.0,user12@example.com
+14,Beauty,West,,2.0,user13@example.com
+15,Beauty,North,,2.0,user14@example.com
+16,Beauty,East,,8.0,user15@example.com
+17,SPORTS,West,,9.0,user16@example.com
+18,Electronics,East,,8.0,user17@example.com
+19,Home,North,,7.0,user18@example.com
+20,SPORTS,East,,3.0,user19@example.com
+21,SPORTS,North,,9.0,user20@example.com
+22, apparel ,East,,7.0,user21@example.com
+23,Electronics,East,,2.0,user22@example.com
+24,Home,East,,2.0,user23@example.com
+25,Beauty,South,29.82,,user24@example.com
+26,Beauty,East,72.75,,user25@example.com
+27,SPORTS,West,64.96,,user26@example.com
+28,Home,North,21.21,,user27@example.com
+29,SPORTS,North,115.75,,user28@example.com
+30,SPORTS,North,70.73,,user29@example.com
+31,SPORTS,South,75.71,,user30@example.com
+32, apparel ,West,31.09,,user31@example.com
+33,Electronics,South,35.33,,user32@example.com
+34,SPORTS,West,136.99,,user33@example.com
+35,Home,South,16.25,,user34@example.com
+36,Electronics,North,42.6,,user35@example.com
+37,Home,North,50.89,,user36@example.com
+38,Home,South,78.63,,user37@example.com
+39, apparel ,South,92.1,,user38@example.com
+40,Beauty,South,79.06,,user39@example.com
+41,Electronics,,21.78,7.0,user40@example.com
+42,Beauty,,44.11,9.0,user41@example.com
+43,Beauty,,128.1,6.0,user42@example.com
+44, apparel ,,99.26,6.0,user43@example.com
+45,Electronics,,100.88,7.0,user44@example.com
+46,Home,,103.83,3.0,user45@example.com
+47,SPORTS,,116.81,3.0,user46@example.com
+48,Home,,18.14,6.0,user47@example.com
+49,Beauty,North,61.33,1.0,invalid
+50,Beauty,North,85.53,3.0,invalid
+51,Beauty,South,57.38,7.0,invalid
+52,Electronics,West,128.23,9.0,invalid
+53, apparel ,West,77.56,5.0,invalid
+54,SPORTS,East,117.61,4.0,invalid
+55,SPORTS,East,129.28,4.0,invalid
+56,Electronics,West,80.67,7.0,invalid
+57,SPORTS,South,137.34,5.0,invalid
+58,Electronics,North,92.2,1.0,invalid
+59,Beauty,South,129.04,5.0,invalid
+60,Beauty,East,57.68,4.0,invalid
+61,Home,East,79.83,7.0,invalid
+62,Beauty,South,84.4,8.0,invalid
+63, apparel ,East,24.7,9.0,invalid
+64,Home,East,65.8,6.0,invalid
+65,SPORTS,West,138.43,4.0,invalid
+66, apparel ,South,98.32,4.0,invalid
+67,Home,North,34.85,2.0,invalid
+68, apparel ,East,57.44,9.0,invalid
+69,Electronics,South,36.82,8.0,invalid
+70,SPORTS,South,13.48,8.0,invalid
+71,Beauty,South,139.84,3.0,invalid
+72,Electronics,South,72.75,3.0,invalid
+73,SPORTS,East,53.05,8.0,invalid
+74,Electronics,South,93.79,5.0,invalid
+75,Beauty,West,11.02,7.0,invalid
+76,SPORTS,South,-50.0,5.0,user75@example.com
+77, apparel ,North,-50.0,4.0,user76@example.com
+78, apparel ,South,-50.0,6.0,user77@example.com
+79,SPORTS,North,-50.0,8.0,user78@example.com
+80,Beauty,North,-50.0,4.0,user79@example.com
+81,Home,North,-50.0,8.0,user80@example.com
+82,SPORTS,South,-50.0,3.0,user81@example.com
+83,Electronics,North,-50.0,4.0,user82@example.com
+84,Home,East,-50.0,9.0,user83@example.com
+85,Beauty,South,-50.0,9.0,user84@example.com
+86,Beauty,North,-50.0,9.0,user85@example.com
+87,Electronics,West,-50.0,3.0,user86@example.com
+88, apparel ,North,-50.0,8.0,user87@example.com
+89,Beauty,South,-50.0,9.0,user88@example.com
+90,Home,South,-50.0,9.0,user89@example.com
+91,SPORTS,South,-50.0,1.0,user90@example.com
+92,Home,West,-50.0,7.0,user91@example.com
+93,Home,South,-50.0,9.0,user92@example.com
+94, apparel ,West,-50.0,7.0,user93@example.com
+95,Home,North,-50.0,3.0,user94@example.com
+96, apparel ,North,-50.0,7.0,user95@example.com
+97, apparel ,East,-50.0,1.0,user96@example.com
+98,Beauty,West,-50.0,5.0,user97@example.com
+99,Beauty,East,-50.0,6.0,user98@example.com
+100,Electronics,East,-50.0,5.0,user99@example.com
+101,Home,West,1000.0,7.0,user100@example.com
+102,Electronics,West,1000.0,3.0,user101@example.com
+103,Home,East,1000.0,6.0,user102@example.com
+104,Electronics,West,1000.0,6.0,user103@example.com
+105,Beauty,North,1000.0,6.0,user104@example.com
+106,Beauty,East,1000.0,3.0,user105@example.com
+107,Beauty,West,1000.0,3.0,user106@example.com
+108,Beauty,West,1000.0,3.0,user107@example.com
+109,SPORTS,North,1000.0,5.0,user108@example.com
+110,Beauty,West,1000.0,6.0,user109@example.com
+111, apparel ,North,1000.0,4.0,user110@example.com
+112,Beauty,West,1000.0,4.0,user111@example.com
+113,SPORTS,West,1000.0,3.0,user112@example.com
+114,SPORTS,West,1000.0,2.0,user113@example.com
+115,SPORTS,East,1000.0,6.0,user114@example.com
+116,SPORTS,North,1000.0,8.0,user115@example.com
+117,Electronics,East,1000.0,3.0,user116@example.com
+118,Electronics,West,1000.0,8.0,user117@example.com
+119, apparel ,South,118.32,6.0,user118@example.com
+120,Electronics,South,131.16,2.0,user119@example.com
+121,SPORTS,North,113.52,4.0,user120@example.com
+122,Beauty,South,122.12,1.0,user121@example.com
+123,Beauty,South,16.85,1.0,user122@example.com
+124,SPORTS,West,42.83,4.0,user123@example.com
+125,Home,South,97.07,5.0,user124@example.com
+126,SPORTS,West,130.14,8.0,user125@example.com
+127,Electronics,West,10.63,2.0,user126@example.com
+128,Beauty,North,82.05,8.0,user127@example.com
+129,SPORTS,South,104.82,3.0,user128@example.com
+130,Beauty,South,14.15,2.0,user129@example.com
+131,SPORTS,West,66.19,7.0,user130@example.com
+132,SPORTS,North,135.39,7.0,user131@example.com
+133,Electronics,East,104.03,6.0,user132@example.com
+134,SPORTS,South,43.27,2.0,user133@example.com
+135,Beauty,North,129.39,2.0,user134@example.com
+136, apparel ,North,58.72,4.0,user135@example.com
+137,Beauty,South,129.47,5.0,user136@example.com
+138,Electronics,North,51.85,9.0,user137@example.com
+139, apparel ,East,92.64,3.0,user138@example.com
+140,SPORTS,West,65.57,2.0,user139@example.com
+141,Home,East,48.48,9.0,user140@example.com
+142, apparel ,North,134.12,2.0,user141@example.com
+143, apparel ,East,36.26,1.0,user142@example.com
+144,SPORTS,East,21.87,4.0,user143@example.com
+145,Home,North,57.87,4.0,user144@example.com
+146,Home,North,110.47,6.0,user145@example.com
+147,Electronics,North,123.04,8.0,user146@example.com
+148, apparel ,South,149.82,9.0,user147@example.com
+149,Home,South,51.49,3.0,user148@example.com
+150,Electronics,East,67.11,9.0,user149@example.com
+151,Home,South,29.15,6.0,user150@example.com
+152, apparel ,North,90.48,1.0,user151@example.com
+153,Home,North,149.66,9.0,user152@example.com
+154, apparel ,East,108.12,2.0,user153@example.com
+155,SPORTS,North,93.33,6.0,user154@example.com
+156,Beauty,North,64.93,8.0,user155@example.com
+157,Electronics,North,138.14,3.0,user156@example.com
+158,SPORTS,East,79.57,3.0,user157@example.com
+159,SPORTS,North,28.81,5.0,user158@example.com
+160,Beauty,South,61.15,8.0,user159@example.com
+161,Home,North,19.4,3.0,user160@example.com
+162,Beauty,East,38.28,6.0,user161@example.com
+163,SPORTS,South,12.47,5.0,user162@example.com
+164,SPORTS,South,73.46,2.0,user163@example.com
+165,SPORTS,East,98.84,7.0,user164@example.com
+166,Home,South,58.06,8.0,user165@example.com
+167, apparel ,West,68.85,6.0,user166@example.com
+168,Electronics,North,144.29,2.0,user167@example.com
+169, apparel ,West,115.27,2.0,user168@example.com
+170,Electronics,South,85.72,4.0,user169@example.com
+171,Electronics,South,49.84,5.0,user170@example.com
+172,Electronics,South,135.58,5.0,user171@example.com
+173,Beauty,South,42.91,3.0,user172@example.com
+174,Beauty,South,55.55,5.0,user173@example.com
+175,Beauty,East,137.27,3.0,user174@example.com
+176,SPORTS,West,84.14,7.0,user175@example.com
+177,Beauty,North,113.92,8.0,user176@example.com
+178,Electronics,North,92.7,6.0,user177@example.com
+179,Home,East,101.48,1.0,user178@example.com
+180,SPORTS,East,51.91,9.0,user179@example.com
+181,Home,North,43.79,1.0,user180@example.com
+182,Electronics,North,55.15,9.0,user181@example.com
+183,SPORTS,East,31.76,1.0,user182@example.com
+184,Beauty,East,132.4,5.0,user183@example.com
+185,SPORTS,East,49.65,1.0,user184@example.com
+186,SPORTS,North,88.61,1.0,user185@example.com
+187,Electronics,East,120.88,7.0,user186@example.com
+188, apparel ,North,119.74,7.0,user187@example.com
+189, apparel ,West,71.37,2.0,user188@example.com
+190, apparel ,West,76.68,9.0,user189@example.com
+191,Beauty,North,149.26,3.0,user190@example.com
+192,Beauty,North,104.44,3.0,user191@example.com
+193,Beauty,North,124.05,3.0,user192@example.com
+194, apparel ,South,136.36,5.0,user193@example.com
+195,Home,South,120.26,2.0,user194@example.com
+196,Electronics,South,35.93,4.0,user195@example.com
+197, apparel ,North,88.7,2.0,user196@example.com
+198,Electronics,West,24.27,1.0,user197@example.com
+199, apparel ,East,101.41,4.0,user198@example.com
+200,Home,North,143.75,7.0,user199@example.com
+201, apparel ,East,81.78,7.0,user200@example.com
+202,Home,South,70.62,4.0,user201@example.com
+203,SPORTS,South,15.02,3.0,user202@example.com
+204,Beauty,East,144.37,8.0,user203@example.com
+205,SPORTS,South,24.42,7.0,user204@example.com
+206, apparel ,East,15.75,8.0,user205@example.com
+207,Beauty,North,44.45,9.0,user206@example.com
+208,Home,East,19.17,8.0,user207@example.com
+209, apparel ,West,73.72,9.0,user208@example.com
+210,Beauty,North,82.25,4.0,user209@example.com
+211, apparel ,North,53.76,4.0,user210@example.com
+212,Beauty,West,17.13,3.0,user211@example.com
+213,Beauty,South,25.62,3.0,user212@example.com
+214,SPORTS,South,63.83,7.0,user213@example.com
+215,Beauty,East,18.47,7.0,user214@example.com
+216, apparel ,North,107.75,8.0,user215@example.com
+217,Electronics,North,38.98,2.0,user216@example.com
+218,Electronics,West,52.29,5.0,user217@example.com
+219,SPORTS,North,65.18,2.0,user218@example.com
+220,Home,South,68.33,9.0,user219@example.com
+221,Electronics,South,10.23,3.0,user220@example.com
+222,SPORTS,South,25.69,2.0,user221@example.com
+223,Beauty,North,130.79,6.0,user222@example.com
+224, apparel ,West,10.17,8.0,user223@example.com
+225,Beauty,South,81.14,9.0,user224@example.com
+226, apparel ,West,78.53,1.0,user225@example.com
+227,Home,North,56.63,3.0,user226@example.com
+228,SPORTS,West,70.39,2.0,user227@example.com
+229,SPORTS,West,119.28,3.0,user228@example.com
+230,Electronics,East,127.77,5.0,user229@example.com
+231,SPORTS,South,46.45,3.0,user230@example.com
+232,Home,East,55.15,1.0,user231@example.com
+233,Electronics,East,43.95,5.0,user232@example.com
+234,Beauty,South,77.18,1.0,user233@example.com
+235,SPORTS,North,105.66,3.0,user234@example.com
+236,Beauty,West,41.96,1.0,user235@example.com
+237,Beauty,North,56.3,1.0,user236@example.com
+238,SPORTS,West,140.25,4.0,user237@example.com
+239, apparel ,East,16.8,8.0,user238@example.com
+240,Beauty,North,74.51,7.0,user239@example.com
+241,Electronics,East,109.62,1.0,user240@example.com
+242,SPORTS,North,31.06,1.0,user241@example.com
+243,Electronics,South,16.63,4.0,user242@example.com
+244,Beauty,South,29.35,6.0,user243@example.com
+245,Beauty,West,138.64,7.0,user244@example.com
+246,Electronics,South,11.3,8.0,user245@example.com
+247,Beauty,North,36.37,4.0,user246@example.com
+248,SPORTS,West,14.38,2.0,user247@example.com
+249,Beauty,East,25.49,1.0,user248@example.com
+250,Electronics,West,96.82,2.0,user249@example.com
+251,Electronics,North,43.83,1.0,user250@example.com
+252,SPORTS,South,89.69,8.0,user251@example.com
+253,Electronics,East,92.63,3.0,user252@example.com
+254, apparel ,North,128.92,8.0,user253@example.com
+255,Beauty,South,10.66,5.0,user254@example.com
+256,Electronics,South,129.47,5.0,user255@example.com
+257,Beauty,West,96.68,5.0,user256@example.com
+258,Electronics,East,32.78,8.0,user257@example.com
+259,Electronics,West,118.21,1.0,user258@example.com
+260,SPORTS,South,129.77,1.0,user259@example.com
+261,Beauty,South,45.6,4.0,user260@example.com
+262,Electronics,North,138.63,4.0,user261@example.com
+263, apparel ,East,73.62,5.0,user262@example.com
+264,Home,East,94.48,7.0,user263@example.com
+265,Home,West,147.85,6.0,user264@example.com
+266,SPORTS,North,60.62,3.0,user265@example.com
+267,SPORTS,East,123.84,3.0,user266@example.com
+268, apparel ,North,54.58,7.0,user267@example.com
+269,Beauty,North,121.89,2.0,user268@example.com
+270,SPORTS,East,94.1,5.0,user269@example.com
+271, apparel ,East,40.29,5.0,user270@example.com
+272,Electronics,West,67.96,7.0,user271@example.com
+273,Electronics,North,54.47,7.0,user272@example.com
+274,Home,South,20.94,5.0,user273@example.com
+275,SPORTS,West,14.18,3.0,user274@example.com
+276,SPORTS,West,58.51,4.0,user275@example.com
+277,SPORTS,South,12.66,4.0,user276@example.com
+278,Beauty,West,33.17,2.0,user277@example.com
+279,Electronics,West,111.53,6.0,user278@example.com
+280,Electronics,West,109.13,2.0,user279@example.com
+281, apparel ,East,113.4,6.0,user280@example.com
+282,SPORTS,West,54.4,7.0,user281@example.com
+283,Beauty,North,134.6,9.0,user282@example.com
+284,SPORTS,South,93.14,2.0,user283@example.com
+285,SPORTS,North,27.64,7.0,user284@example.com
+286,Home,South,30.12,1.0,user285@example.com
+287,Electronics,North,107.03,4.0,user286@example.com
+288,SPORTS,East,34.21,2.0,user287@example.com
+289,SPORTS,West,81.02,2.0,user288@example.com
+290,SPORTS,South,148.85,2.0,user289@example.com
+291,Home,East,10.56,1.0,user290@example.com
+292, apparel ,South,12.32,8.0,user291@example.com
+293,Home,North,149.03,1.0,user292@example.com
+294, apparel ,West,91.85,4.0,user293@example.com
+295,SPORTS,South,27.77,7.0,user294@example.com
+296,SPORTS,South,135.62,9.0,user295@example.com
+297,Home,East,133.25,8.0,user296@example.com
+298,SPORTS,East,85.07,2.0,user297@example.com
+299, apparel ,North,97.05,9.0,user298@example.com
+300,Electronics,South,48.25,6.0,user299@example.com
+301, apparel ,East,17.07,2.0,user300@example.com
+302,Home,North,93.24,5.0,user301@example.com
+303,Electronics,East,51.27,9.0,user302@example.com
+304,Home,North,102.91,4.0,user303@example.com
+305,SPORTS,North,127.07,2.0,user304@example.com
+306,Electronics,East,12.54,8.0,user305@example.com
+307, apparel ,North,93.4,9.0,user306@example.com
+308,SPORTS,South,42.38,9.0,user307@example.com
+309, apparel ,South,132.34,9.0,user308@example.com
+310,Electronics,East,45.51,8.0,user309@example.com
+311,Beauty,East,95.51,5.0,user310@example.com
+312,Beauty,East,87.5,2.0,user311@example.com
+313,Electronics,West,65.46,6.0,user312@example.com
+314, apparel ,East,104.87,2.0,user313@example.com
+315, apparel ,South,111.61,5.0,user314@example.com
+316,Beauty,South,89.37,6.0,user315@example.com
+317,Beauty,South,116.18,9.0,user316@example.com
+318,Beauty,East,147.68,3.0,user317@example.com
+319,Home,East,68.7,3.0,user318@example.com
+320,Beauty,South,82.04,7.0,user319@example.com
+321, apparel ,West,11.75,1.0,user320@example.com
+322,Electronics,North,121.44,6.0,user321@example.com
+323,Beauty,South,82.83,7.0,user322@example.com
+324,Home,East,67.11,5.0,user323@example.com
+325,Home,East,23.17,4.0,user324@example.com
+326, apparel ,East,134.55,8.0,user325@example.com
+327, apparel ,East,65.3,4.0,user326@example.com
+328,Electronics,East,105.56,7.0,user327@example.com
+329,Electronics,South,30.91,5.0,user328@example.com
+330,SPORTS,North,144.62,1.0,user329@example.com
+331,SPORTS,South,34.98,5.0,user330@example.com
+332, apparel ,South,37.94,1.0,user331@example.com
+333, apparel ,South,130.26,9.0,user332@example.com
+334,Home,East,137.76,6.0,user333@example.com
+335,SPORTS,West,39.7,4.0,user334@example.com
+336,Home,South,75.77,5.0,user335@example.com
+337,Home,East,112.69,6.0,user336@example.com
+338, apparel ,East,132.97,3.0,user337@example.com
+339, apparel ,North,63.07,3.0,user338@example.com
+340,Home,South,82.38,4.0,user339@example.com
+341,Beauty,South,113.84,3.0,user340@example.com
+342, apparel ,South,112.36,7.0,user341@example.com
+343,Beauty,East,119.61,1.0,user342@example.com
+344,SPORTS,South,89.79,8.0,user343@example.com
+345,Home,South,24.65,4.0,user344@example.com
+346, apparel ,North,136.56,6.0,user345@example.com
+347,Home,South,131.18,2.0,user346@example.com
+348,Home,South,121.73,4.0,user347@example.com
+349,Electronics,West,23.98,7.0,user348@example.com
+350,Electronics,East,38.62,3.0,user349@example.com
+351,SPORTS,West,114.1,2.0,user350@example.com
+352,Electronics,East,13.24,5.0,user351@example.com
+353, apparel ,East,147.09,2.0,user352@example.com
+354,SPORTS,East,62.8,3.0,user353@example.com
+355,Home,North,110.7,5.0,user354@example.com
+356,Home,North,134.26,6.0,user355@example.com
+357,Electronics,North,65.25,6.0,user356@example.com
+358,Home,North,54.68,7.0,user357@example.com
+359,Electronics,North,95.22,8.0,user358@example.com
+360,Beauty,North,91.34,1.0,user359@example.com
+361,Home,East,67.28,4.0,user360@example.com
+362,Home,South,94.25,1.0,user361@example.com
+363, apparel ,West,140.95,1.0,user362@example.com
+364,Home,East,75.47,2.0,user363@example.com
+365,Electronics,South,37.54,6.0,user364@example.com
+366,SPORTS,North,62.81,9.0,user365@example.com
+367,SPORTS,East,65.17,7.0,user366@example.com
+368, apparel ,East,28.36,6.0,user367@example.com
+369,Electronics,East,32.8,8.0,user368@example.com
+370,Beauty,West,105.84,2.0,user369@example.com
+371, apparel ,East,57.53,8.0,user370@example.com
+372,Beauty,North,143.69,9.0,user371@example.com
+373,SPORTS,North,44.1,1.0,user372@example.com
+374, apparel ,South,23.85,5.0,user373@example.com
+375,Home,North,115.49,8.0,user374@example.com
+376,Electronics,North,133.35,5.0,user375@example.com
+377,Beauty,North,48.94,8.0,user376@example.com
+378,Beauty,East,38.29,9.0,user377@example.com
+379, apparel ,East,36.01,5.0,user378@example.com
+380, apparel ,North,83.08,1.0,user379@example.com
+381,Electronics,East,75.58,4.0,user380@example.com
+382,Home,East,46.32,2.0,user381@example.com
+383,Home,East,16.32,5.0,user382@example.com
+384, apparel ,South,77.41,6.0,user383@example.com
+385,Electronics,West,144.31,5.0,user384@example.com
+386,Electronics,North,101.35,2.0,user385@example.com
+387,Electronics,West,79.37,3.0,user386@example.com
+388,Home,East,25.5,7.0,user387@example.com
+389,Home,West,45.34,1.0,user388@example.com
+390,Electronics,East,51.27,2.0,user389@example.com
+391,Beauty,South,117.07,9.0,user390@example.com
+392,Electronics,East,132.74,1.0,user391@example.com
+393, apparel ,West,136.23,4.0,user392@example.com
+394,SPORTS,South,147.84,2.0,user393@example.com
+395,Beauty,North,147.53,1.0,user394@example.com
+396,Home,West,143.42,4.0,user395@example.com
+397,Electronics,North,20.06,5.0,user396@example.com
+398,Electronics,South,29.29,2.0,user397@example.com
+399, apparel ,West,52.63,1.0,user398@example.com
+400, apparel ,North,87.41,2.0,user399@example.com
+401,Home,South,23.58,6.0,user400@example.com
+402,Beauty,North,128.41,8.0,user401@example.com
+403, apparel ,West,96.35,2.0,user402@example.com
+404,Home,East,85.93,3.0,user403@example.com
+405,SPORTS,East,33.14,4.0,user404@example.com
+406,SPORTS,South,45.46,4.0,user405@example.com
+407,SPORTS,North,32.44,3.0,user406@example.com
+408,Electronics,West,129.27,1.0,user407@example.com
+409,Home,West,91.79,5.0,user408@example.com
+410,Electronics,North,112.92,4.0,user409@example.com
+411,Electronics,North,51.44,4.0,user410@example.com
+412, apparel ,North,61.98,3.0,user411@example.com
+413, apparel ,West,66.68,9.0,user412@example.com
+414,Electronics,North,116.4,6.0,user413@example.com
+415,Electronics,West,118.13,4.0,user414@example.com
+416,Beauty,South,38.95,2.0,user415@example.com
+417,Home,East,141.82,8.0,user416@example.com
+418,Electronics,East,26.89,8.0,user417@example.com
+419, apparel ,West,135.46,1.0,user418@example.com
+420,SPORTS,North,24.06,9.0,user419@example.com
+421,Home,North,47.04,7.0,user420@example.com
+422,Beauty,West,128.51,1.0,user421@example.com
+423,Beauty,South,35.13,7.0,user422@example.com
+424,SPORTS,West,67.9,1.0,user423@example.com
+425,SPORTS,East,72.98,1.0,user424@example.com
+426,Electronics,East,44.34,2.0,user425@example.com
+427,Home,South,109.43,5.0,user426@example.com
+428,Home,East,129.19,6.0,user427@example.com
+429,Electronics,South,132.44,4.0,user428@example.com
+430,Beauty,West,57.51,2.0,user429@example.com
+431,Electronics,East,84.32,2.0,user430@example.com
+432,Beauty,West,44.78,8.0,user431@example.com
+433,Home,North,44.27,9.0,user432@example.com
+434,Electronics,West,32.58,7.0,user433@example.com
+435,SPORTS,South,141.6,1.0,user434@example.com
+436,Electronics,North,134.32,8.0,user435@example.com
+437,SPORTS,West,118.83,7.0,user436@example.com
+438,Home,North,82.47,5.0,user437@example.com
+439,Electronics,South,78.69,2.0,user438@example.com
+440, apparel ,West,84.16,9.0,user439@example.com
+441,Home,East,85.12,4.0,user440@example.com
+442, apparel ,West,70.84,1.0,user441@example.com
+443,Electronics,South,28.45,2.0,user442@example.com
+444,SPORTS,East,27.59,4.0,user443@example.com
+445,SPORTS,South,143.31,1.0,user444@example.com
+446,Beauty,North,77.48,3.0,user445@example.com
+447, apparel ,North,143.45,5.0,user446@example.com
+448,Home,West,32.9,9.0,user447@example.com
+449,SPORTS,South,87.62,1.0,user448@example.com
+450, apparel ,East,39.08,6.0,user449@example.com
+451,Home,West,45.45,9.0,user450@example.com
+452,Home,West,14.21,8.0,user451@example.com
+453,SPORTS,West,26.65,9.0,user452@example.com
+454,Electronics,West,138.36,2.0,user453@example.com
+455,SPORTS,East,55.01,8.0,user454@example.com
+456,SPORTS,East,95.14,9.0,user455@example.com
+457,Electronics,East,75.1,3.0,user456@example.com
+458,Beauty,North,66.06,5.0,user457@example.com
+459,Home,West,84.46,5.0,user458@example.com
+460,Electronics,North,36.21,5.0,user459@example.com
+461,Beauty,North,148.4,3.0,user460@example.com
+462,Electronics,North,124.56,9.0,user461@example.com
+463,Beauty,North,113.83,9.0,user462@example.com
+464,SPORTS,North,75.63,4.0,user463@example.com
+465,Electronics,North,31.4,8.0,user464@example.com
+466,Home,North,138.89,4.0,user465@example.com
+467,Electronics,North,57.79,8.0,user466@example.com
+468,SPORTS,West,17.01,6.0,user467@example.com
+469,Electronics,East,57.94,5.0,user468@example.com
+470,Home,South,121.22,2.0,user469@example.com
+471,Beauty,West,97.18,6.0,user470@example.com
+472,Home,North,115.12,3.0,user471@example.com
+473,SPORTS,East,121.11,2.0,user472@example.com
+474,SPORTS,West,39.67,2.0,user473@example.com
+475,Beauty,North,139.33,9.0,user474@example.com
+476,Beauty,North,71.32,1.0,user475@example.com
+477,Home,North,99.46,8.0,user476@example.com
+478,Electronics,West,10.32,8.0,user477@example.com
+479,Beauty,South,149.07,1.0,user478@example.com
+480,Electronics,North,49.33,6.0,user479@example.com
+481, apparel ,South,18.69,6.0,user480@example.com
+482,Home,North,74.16,4.0,user481@example.com
+483, apparel ,North,28.06,7.0,user482@example.com
+484,Beauty,South,31.33,4.0,user483@example.com
+485,SPORTS,East,98.52,4.0,user484@example.com
+486, apparel ,South,65.01,4.0,user485@example.com
+487, apparel ,South,139.06,8.0,user486@example.com
+488,SPORTS,North,54.68,6.0,user487@example.com
+489,Beauty,North,111.67,4.0,user488@example.com
+490,Beauty,North,74.55,9.0,user489@example.com
+491,Home,West,102.39,8.0,user490@example.com
+492,Home,South,93.96,9.0,user491@example.com
+493,Beauty,East,76.19,7.0,user492@example.com
+494,Beauty,West,143.01,4.0,user493@example.com
+495, apparel ,North,57.98,7.0,user494@example.com
+496,SPORTS,South,34.81,3.0,user495@example.com
+497,Electronics,West,104.93,3.0,user496@example.com
+498, apparel ,West,128.44,5.0,user497@example.com
+499,Home,East,15.64,9.0,user498@example.com
+500,SPORTS,East,72.95,6.0,user499@example.com
+501,Electronics,East,134.95,4.0,user500@example.com
+502,Beauty,East,114.95,5.0,user501@example.com
+503,Home,South,148.85,3.0,user502@example.com
+504,Home,South,84.4,6.0,user503@example.com
+505, apparel ,South,102.4,4.0,user504@example.com
+506,SPORTS,East,52.35,5.0,user505@example.com
+507,SPORTS,East,142.65,4.0,user506@example.com
+508, apparel ,West,61.29,3.0,user507@example.com
+509, apparel ,North,113.39,9.0,user508@example.com
+510, apparel ,West,66.44,4.0,user509@example.com
+511,Home,West,88.65,1.0,user510@example.com
+512,Beauty,East,110.77,4.0,user511@example.com
+513,Home,North,81.25,5.0,user512@example.com
+514,Home,West,136.99,1.0,user513@example.com
+515,Home,East,68.7,3.0,user514@example.com
+516,Electronics,North,100.59,2.0,user515@example.com
+517,Home,South,57.93,5.0,user516@example.com
+518,Electronics,East,67.14,7.0,user517@example.com
+519,SPORTS,West,71.61,9.0,user518@example.com
+520,SPORTS,South,27.61,4.0,user519@example.com
+499,Home,East,15.64,9.0,user498@example.com
+500,SPORTS,East,72.95,6.0,user499@example.com
+501,Electronics,East,134.95,4.0,user500@example.com
+502,Beauty,East,114.95,5.0,user501@example.com
+503,Home,South,148.85,3.0,user502@example.com
+504,Home,South,84.4,6.0,user503@example.com
+505, apparel ,South,102.4,4.0,user504@example.com
+506,SPORTS,East,52.35,5.0,user505@example.com
+507,SPORTS,East,142.65,4.0,user506@example.com
+508, apparel ,West,61.29,3.0,user507@example.com
+509, apparel ,North,113.39,9.0,user508@example.com
+510, apparel ,West,66.44,4.0,user509@example.com
+511,Home,West,88.65,1.0,user510@example.com
+512,Beauty,East,110.77,4.0,user511@example.com
+513,Home,North,81.25,5.0,user512@example.com
+514,Home,West,136.99,1.0,user513@example.com
+515,Home,East,68.7,3.0,user514@example.com
+516,Electronics,North,100.59,2.0,user515@example.com
+517,Home,South,57.93,5.0,user516@example.com
+518,Electronics,East,67.14,7.0,user517@example.com
+519,SPORTS,West,71.61,9.0,user518@example.com
+520,SPORTS,South,27.61,4.0,user519@example.com

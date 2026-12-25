@@ -1,0 +1,9 @@
+Step,Affected
+Exact duplicates removed,22
+Category standardized,205
+"Negative amounts flagged, preserved",25
+Outliers flagged,18
+Amount missing imputed,24
+Quantity missing imputed,16
+Region missing labeled,8
+Invalid emails flagged,27

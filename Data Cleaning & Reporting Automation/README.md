@@ -1,0 +1,1 @@
+Run pip install -r requirements.txt then python run.py. Outputs are included from a successful local execution. Demo data is synthetic; review RESULTS.md before submission. Original mentor feedback was not supplied.

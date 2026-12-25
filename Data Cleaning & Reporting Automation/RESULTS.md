@@ -1,0 +1,2 @@
+# Automated cleaning
+Synthetic demonstration dataset; not the original report dataset. Run python run.py to regenerate demo and outputs, or python run.py input.csv output_dir for a compatible input. 542 rows reduced to 520; 22 duplicates removed; 48 missing Amount/Quantity/Region values handled; 25 negative amounts preserved and flagged; 18 outliers and 27 invalid emails flagged. Audit is step-level counts. No date/status fields in this demonstration. Assertions passed for duplicate removal and required-field completeness.
